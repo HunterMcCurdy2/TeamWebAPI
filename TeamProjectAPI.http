@@ -1,0 +1,11 @@
+@TeamProjectAPI_HostAddress = http://localhost:5000
+
+GET {{TeamProjectAPI_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{TeamProjectAPI_HostAddress}}/todos/1
+Accept: application/json
+
+###
